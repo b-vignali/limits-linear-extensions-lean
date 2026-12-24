@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "BL.brightwell_luczak_conjecture",
+    "BL.decoupling_bound",
+    "BL.limits_of_posets_extremal",
+    "BL.extremal_iff_limit_of_posets",
+    "BL.extremal_measures_closed",
+    "BL.vershik_conjecture_central",
+    "BL.ergodicCentral_iff_limit_of_paths",
+    "BL.vershik_conjecture_traces",
+    "BL.vershik_conjecture_young",
+    "BL.vershik_conjecture_lattice"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
