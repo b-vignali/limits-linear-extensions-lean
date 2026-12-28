@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite the article and this software."
+type: software
+title: "Lean 4 formalization of “Limits of uniform linear extensions are extremal”"
+version: 1.0.0
+date-released: 2026-12-28
+license: Apache-2.0
+repository-code: "https://github.com/b-vignali/limits-linear-extensions-lean"
+url: "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000047&version=1"
+keywords:
+  - Lean 4
+  - formal verification
+  - linear extensions
+  - order-invariant measures
+  - central measures
+authors:
+  - family-names: Vignali
+    given-names: Benoit
+    orcid: "https://orcid.org/0009-0007-3541-4077"
+    affiliation: "Independent researcher, France"
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Limits of uniform linear extensions are extremal: proof of conjectures of Brightwell–Luczak and Vershik"
+  year: 2026
+  month: 12
+  doi: 10.5281/zenodo.25607295
+  url: "https://doi.org/10.5281/zenodo.25607295"
+  publisher:
+    name: Zenodo
+  authors:
+    - family-names: Vignali
+      given-names: Benoit
+      orcid: "https://orcid.org/0009-0007-3541-4077"
+      affiliation: "Independent researcher, France"
