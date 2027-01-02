@@ -1,5 +1,7 @@
 # Limits of uniform linear extensions are extremal
 
+[**Paper on Zenodo**](https://doi.org/10.5281/zenodo.25607296) · [Lean statements](#the-theorems) · [Check the proofs](#check-it) · [How to cite](CITATION.cff)
+
 This Lean 4 project proves two conjectures on random infinite partially ordered sets: Conjecture 7.7 of Brightwell and Luczak (2011) and Conjecture 1 of Vershik (2013). It accompanies B. Vignali, *Limits of uniform linear extensions are extremal: proof of conjectures of Brightwell–Luczak and Vershik* (2026), [doi:10.5281/zenodo.25607296](https://doi.org/10.5281/zenodo.25607296). Theorem numbers below are those of this article.
 
 ## The result
